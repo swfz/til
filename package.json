@@ -85,7 +85,7 @@
     "identity-obj-proxy": "3.0.0",
     "install": "0.13.0",
     "jsdom": "31.0.1",
-    "lint-staged": "17.6.0",
+    "lint-staged": "17.6.1",
     "msw": "3.0.6",
     "playwright": "1.63.0",
     "postcss": "8.5.33",

@@ -315,8 +315,8 @@ importers:
         specifier: 14.6.13
         version: 14.6.13(@testing-library/dom@10.4.2)
       '@textlint-ja/textlint-rule-no-insert-dropping-sa':
-        specifier: 2.0.1
-        version: 2.0.1
+        specifier: 2.0.2
+        version: 2.0.2
       '@types/dompurify':
         specifier: 3.2.0
         version: 3.2.0
@@ -3118,8 +3118,8 @@ packages:
     peerDependencies:
       '@testing-library/dom': '>=7.21.4'
 
-  '@textlint-ja/textlint-rule-no-insert-dropping-sa@2.0.1':
-    resolution: {integrity: sha512-ayBSq7K54TeA23dJt/oZeC4532+IwJ6J7ejHvbLV3AgdqlyXEC3xkVsBFmxT90sUegWxpzJwu9qBeByfVXR2FA==}
+  '@textlint-ja/textlint-rule-no-insert-dropping-sa@2.0.2':
+    resolution: {integrity: sha512-ZLAau3xtPiwtIeQ/SjO6s6yVy9SuID0zteHY0TEmBKsbrEJGOgRv2fcvyvcNx4N9KB+DONcgqhe+6NcClYn3Tg==}
 
   '@textlint-rule/textlint-rule-no-invalid-control-character@3.0.0':
     resolution: {integrity: sha512-2o9n4z49ntSPtJPlcJtxakyB4dAg2MKSvR9ZCZEHjye0ee27oWYzK6yHz2HjsXQqt9VeCwxNHDOIGIx2CQX0Dw==}
@@ -6733,6 +6733,9 @@ packages:
 
   kuromojin@3.0.0:
     resolution: {integrity: sha512-3h3qnn/NVVhqoKFP4oc7e6apO2B01Atc056oiVlIY7Uoup4rhrnBe28g3y9lK1HTmLDQEejvXB+3I3qxAneF7A==}
+
+  kuromojin@3.1.0:
+    resolution: {integrity: sha512-czp55A9IINhX8uGjD5zE9IKr+/oy4q8mUtUQi/xUkUkE93ER3COB92PONzX0CHiY4mrzjyuPeTg2swn7mUWEkg==}
 
   language-subtag-registry@0.3.23:
     resolution: {integrity: sha512-0K65Lea881pHotoGEa5gDlMxt3pctLi2RplBb7Ezh4rRdLEOtgi7n4EwK9lamnUCkKBqaeKRVebTq6BAxSkpXQ==}
@@ -12697,10 +12700,10 @@ snapshots:
     dependencies:
       '@testing-library/dom': 10.4.2
 
-  '@textlint-ja/textlint-rule-no-insert-dropping-sa@2.0.1':
+  '@textlint-ja/textlint-rule-no-insert-dropping-sa@2.0.2':
     dependencies:
       array-find-index: 1.0.2
-      kuromojin: 3.0.0
+      kuromojin: 3.1.0
       morpheme-match-all: 2.0.5
 
   '@textlint-rule/textlint-rule-no-invalid-control-character@3.0.0': {}
@@ -17538,6 +17541,8 @@ snapshots:
     dependencies:
       kuromoji: 0.1.2
       lru_map: 0.4.1
+
+  kuromojin@3.1.0: {}
 
   language-subtag-registry@0.3.23: {}
 

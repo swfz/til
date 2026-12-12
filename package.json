@@ -58,7 +58,7 @@
     "@testing-library/user-event": "14.6.13",
     "@textlint-ja/textlint-rule-no-insert-dropping-sa": "2.0.2",
     "@types/dompurify": "3.2.0",
-    "@types/lodash": "4.17.27",
+    "@types/lodash": "4.17.28",
     "@types/node": "26.6.11",
     "@types/react-dom": "19.3.0",
     "@types/react-helmet": "6.1.11",

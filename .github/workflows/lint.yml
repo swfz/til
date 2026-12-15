@@ -5,6 +5,9 @@ on:
     paths:
       - 'content/blog/**/*.md'
 
+permissions:
+  contents: read
+
 jobs:
   textlint:
     runs-on: ubuntu-latest

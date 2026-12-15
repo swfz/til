@@ -59,6 +59,9 @@ yarn vrt -u
 | BUILD | ビルド種別 | ビルド時に使用、Cloudflare側で設定[production, preview] |
 | START_DATE | YYYY-MM-DD | 設定された値以降の記事データをビルド対象とする、主に開発、テスト、執筆時確認用  |
 | END_DATE | YYYY-MM-DD | 設定された値以前の記事データをビルド対象とする、主に開発、テスト、執筆時確認用 |
+| CONTENT_CHANGED | true / false | `false` のとき search-index.json と fts.sql の生成をスキップする（未設定・`true` なら生成）。deploy.sh が記事の変更有無に応じて設定 |
+| CF_ACCOUNT_ID | CloudflareのアカウントID | deploy.sh で使用（デプロイ履歴の取得と本番 D1 への全文検索データ同期）。Cloudflare Pages のビルド環境で設定 |
+| CF_API_KEY | CloudflareのAPIトークン | deploy.sh で使用（同上）。Cloudflare Pages のビルド環境で設定 |
 
 
 ## 記事作成

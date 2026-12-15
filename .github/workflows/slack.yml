@@ -8,6 +8,10 @@ on:
       - Playwright Tests
     types:
       - completed
+permissions:
+  actions: read
+  contents: read
+
 jobs:
   main:
     name: main

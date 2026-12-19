@@ -460,8 +460,8 @@ importers:
         specifier: 1.0.1
         version: 1.0.1
       textlint-rule-period-in-list-item:
-        specifier: 1.0.1
-        version: 1.0.1
+        specifier: 2.0.0
+        version: 2.0.0
       textlint-rule-prefer-tari-tari:
         specifier: 1.0.3
         version: 1.0.3(supports-color@10.2.2)
@@ -4118,6 +4118,10 @@ packages:
 
   check-ends-with-period@3.0.2:
     resolution: {integrity: sha512-/Bw+avucqqZ7PjKCVDod1QDGyZjo7Ht2701pdgcpTXzK5jI73/OUh3VR+m18jNUoJx5DSOUv0AxELZF7FYtcDA==}
+
+  check-ends-with-period@4.0.0:
+    resolution: {integrity: sha512-pzXVf/wcdJ5kRKUKtA++YkEYFmC5TWMvvjlwHFKo7jQ4kEwpA/Cpxe8iNZYUXBybIsy1vtWQ5Ztvfag2F+/8Tg==}
+    engines: {node: '>=20.19.0'}
 
   cheerio-select@2.1.0:
     resolution: {integrity: sha512-9v9kG0LvzrlcungtnJtpGNxY+fzECQKhK4EGJX2vByejiMX84MFNQw4UxPJl3bFbTMw+Dfs37XaIkCwTZfLh4g==}
@@ -9084,8 +9088,9 @@ packages:
   textlint-rule-no-zero-width-spaces@1.0.2:
     resolution: {integrity: sha512-COHfv3SP9DfsjdNrbHQxqzalB5viq5C7KwovGJ7c7kUFw2FMCOh2ajxn37Sgr45X239ebax4sEi2AC5vFR2uhw==}
 
-  textlint-rule-period-in-list-item@1.0.1:
-    resolution: {integrity: sha512-dNPa4WzePcgsz8A+CxFGQgKNZCEvjjwMCu3DFcpYB4eKuhcSISEiS/mvEO42oGAALJluYdYVZxN3yMD6XzkLBA==}
+  textlint-rule-period-in-list-item@2.0.0:
+    resolution: {integrity: sha512-dnA6LMym/FhdfGYB8E/HRxrov4izE2AfsVGt+/SEfDTvpVpwsivGlcq/3AH83fUdA4feI2Eq74/J3hdHQkW2EA==}
+    engines: {node: '>=20.19.0'}
 
   textlint-rule-prefer-tari-tari@1.0.3:
     resolution: {integrity: sha512-86jSAIDX+o9zCANePo0OkRRgxJkfSoWrrJd6pF3P8X+AAYvlSYeq11HcnLfQIwodQLxkPpjJD7Y7XhmnGWSXRA==}
@@ -13936,6 +13941,8 @@ snapshots:
   check-ends-with-period@3.0.2:
     dependencies:
       emoji-regex: 10.3.0
+
+  check-ends-with-period@4.0.0: {}
 
   cheerio-select@2.1.0:
     dependencies:
@@ -20219,9 +20226,9 @@ snapshots:
 
   textlint-rule-no-zero-width-spaces@1.0.2: {}
 
-  textlint-rule-period-in-list-item@1.0.1:
+  textlint-rule-period-in-list-item@2.0.0:
     dependencies:
-      check-ends-with-period: 3.0.2
+      check-ends-with-period: 4.0.0
 
   textlint-rule-prefer-tari-tari@1.0.3(supports-color@10.2.2):
     dependencies:

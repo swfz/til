@@ -292,8 +292,8 @@ importers:
         specifier: 8.1.5
         version: 8.1.5(@babel/core@7.29.0(supports-color@10.2.2))(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
       '@cloudflare/workers-types':
-        specifier: 5.20261203.1
-        version: 5.20261203.1
+        specifier: 5.20261207.1
+        version: 5.20261207.1
       '@eslint/compat':
         specifier: 2.1.1
         version: 2.1.1(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
@@ -491,7 +491,7 @@ importers:
         version: 5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.9(@types/node@26.6.11)(graphql@16.12.0)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0)))(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0))
       wrangler:
         specifier: 4.171.1
-        version: 4.171.1(@cloudflare/workers-types@5.20261203.1)(@types/node@26.6.11)(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.9(@types/node@26.6.11)(graphql@16.12.0)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0)))(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0)))
+        version: 4.171.1(@cloudflare/workers-types@5.20261207.1)(@types/node@26.6.11)(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.9(@types/node@26.6.11)(graphql@16.12.0)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0)))(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0)))
 
 packages:
 
@@ -1252,8 +1252,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@cloudflare/workers-types@5.20261203.1':
-    resolution: {integrity: sha512-eGUKXCBOnUGtTbDp+9KgyGOjVsJzxA3tRVUOy9NPgrBc7r/uI8PVXwigRgO9jVXFlY2lp9UWpyIQKj0pT7wkmQ==}
+  '@cloudflare/workers-types@5.20261207.1':
+    resolution: {integrity: sha512-VTDKl/dJDuNCBNEu95D1CPEV+y69Ak3lFw2xdgVyv29zHjGPYJrPbVN0fKqtPx6rUUjOhWVcOOZhN9ieixLq3Q==}
 
   '@cloudflare/workers-utils@0.62.0':
     resolution: {integrity: sha512-yGG24Wt9gvUckpe+BpseyKWt+q1GjstUofD6hxpkRWw3P2jXZ+ZqxzGLwI3tZVaN1A1gfl45kfjzCIyXorUyBA==}
@@ -10958,7 +10958,7 @@ snapshots:
   '@cloudflare/workerd-windows-64@1.20261203.1':
     optional: true
 
-  '@cloudflare/workers-types@5.20261203.1': {}
+  '@cloudflare/workers-types@5.20261207.1': {}
 
   '@cloudflare/workers-utils@0.62.0(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.9(@types/node@26.6.11)(graphql@16.12.0)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0)))(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0)))':
     dependencies:
@@ -21076,7 +21076,7 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261203.1
       '@cloudflare/workerd-windows-64': 1.20261203.1
 
-  wrangler@4.171.1(@cloudflare/workers-types@5.20261203.1)(@types/node@26.6.11)(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.9(@types/node@26.6.11)(graphql@16.12.0)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0)))(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0))):
+  wrangler@4.171.1(@cloudflare/workers-types@5.20261207.1)(@types/node@26.6.11)(vitest@5.1.2(@types/node@26.6.11)(jsdom@31.0.1)(msw@3.0.9(@types/node@26.6.11)(graphql@16.12.0)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0)))(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@26.6.11)(jiti@2.7.0)(sass@1.108.2)(terser@5.39.0)(tsx@4.23.15)(yaml@2.9.0))):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261203.1)
@@ -21092,7 +21092,7 @@ snapshots:
       unenv: 2.0.0-rc.24
       workerd: 1.20261203.1
     optionalDependencies:
-      '@cloudflare/workers-types': 5.20261203.1
+      '@cloudflare/workers-types': 5.20261207.1
       fsevents: 2.3.3
     transitivePeerDependencies:
       - '@types/node'

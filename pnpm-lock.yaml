@@ -363,6 +363,9 @@ importers:
       eslint-config-prettier:
         specifier: 10.2.0
         version: 10.2.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
+      eslint-formatter-compact:
+        specifier: 9.0.1
+        version: 9.0.1
       eslint-interactive:
         specifier: 14.0.0
         version: 14.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
@@ -4971,6 +4974,10 @@ packages:
         optional: true
       typescript:
         optional: true
+
+  eslint-formatter-compact@9.0.1:
+    resolution: {integrity: sha512-mBAti2tb403dQGMyilQTYHU80stem3N7jdtKW+tmn5gj3JNF7ki0rgCZtJFw4iMayTH862FTUIqCdp70ug0S0Q==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   eslint-import-resolver-node@0.3.9:
     resolution: {integrity: sha512-WFj2isz22JahUv+B788TlO3N6zL3nNJGU8CcZbPZvVEkBPaJdCV4vy5wyghty5ROFbCRnm132v8BScu5/1BQ8g==}
@@ -14987,6 +14994,8 @@ snapshots:
       eslint-plugin-react-hooks: 4.6.0(eslint@7.32.0(supports-color@10.2.2))
     optionalDependencies:
       typescript: 6.0.3
+
+  eslint-formatter-compact@9.0.1: {}
 
   eslint-import-resolver-node@0.3.9(supports-color@10.2.2):
     dependencies:

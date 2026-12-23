@@ -15,6 +15,7 @@ swfz の TIL ブログ（https://til.swfz.io）。Gatsbyで静的サイトを作
 | Prettier のチェック | `pnpm lint:format`（整形は `pnpm format`） |
 | 記事の textlint | `pnpm lint:md`（`content/blog` が対象） |
 | VRT | `END_DATE=2023-11-01 pnpm build && pnpm vrt`（Playwright。初回は `pnpm playwright install` でブラウザを入れる。スナップショット更新は `pnpm vrt -u`） |
+| ローカル D1 に検索インデックスを入れる | `pnpm sync-fts:local`（先に `pnpm build` で `public/search-index.json` を作っておく。ローカル D1（`.wrangler/`）へのマイグレーション適用 `pnpm d1:migrate:local` も中で行うので、クリーンな環境でもそのまま動く） |
 
 - `pnpm lint:md` は既存記事に残っている指摘で exit 1 になる。書いた・直した記事は `pnpm exec textlint content/blog/entries/<dir>/index.md` のようにファイルを指定して確認する
 - VRTは記事数で見た目が変わるので、2023-11-01以前の記事だけでビルドしてから比べる

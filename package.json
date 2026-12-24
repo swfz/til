@@ -127,7 +127,7 @@
     "build": "gatsby build",
     "dev": "NODE_ENV=development gatsby develop",
     "lint:md": "textlint content/blog",
-    "lint:es": "eslint -c ./eslint.config.mjs 'src/**/*.{js,ts,tsx}' '*.{ts,js,tsx}' ",
+    "lint:es": "eslint -c ./eslint.config.mjs --max-warnings=0 'src/**/*.{js,ts,tsx}' '*.{ts,js,tsx}'",
     "lint:format": "prettier --check \"**/*.{js,ts,jsx,tsx,json}\"",
     "format": "prettier --write \"**/*.{js,ts,jsx,tsx,json}\"",
     "start": "npm run develop",

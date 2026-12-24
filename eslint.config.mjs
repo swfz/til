@@ -30,6 +30,8 @@ export default [{
         "**/jest.resolver.js",
         "**/jest-preprocess.js",
         "public/*",
+        // gatsby develop / build が生成する型定義
+        "src/gatsby-types.d.ts",
     ],
 }, ...fixupConfigRules(compat.extends(
     "eslint:recommended",
@@ -103,5 +105,23 @@ export default [{
         "react/no-array-index-key": "warn",
         "gatsby/limited-exports": "warn",
         "gatsby/no-anonymous-exports": "warn",
+    },
+}, {
+    // tailwindcss の recommended は対象の拡張子が決まっていて、その外ではプラグインを参照できない
+    files: ["**/*.{js,jsx,ts,tsx}"],
+    rules: {
+        // Tailwind に無い自前のクラス。link / label は src/styles/global.css で定義し、
+        // それ以外は検索 UI の要素を示すための名前。ここに無い名前は書き間違いとして警告する
+        "tailwindcss/no-custom-classname": ["warn", {
+            whitelist: [
+                "^link$",
+                "^label$",
+                "^open$",
+                "^close$",
+                "^popover$",
+                "^reset-button$",
+                "^search-(root|input|button|icon|result-list|result-item|result-item-snippet)$",
+            ],
+        }],
     },
 }];

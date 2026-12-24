@@ -25,7 +25,6 @@ const Bio: React.FC = () => {
     }
   `)
 
-  // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
   const { author, social } = data!.site!.siteMetadata!
   const image = data.avatar?.childImageSharp?.gatsbyImageData || ({} as IGatsbyImageData) // FIXME: not good
 
@@ -33,7 +32,7 @@ const Bio: React.FC = () => {
     <>
       <div className="py-4">
         <h3>Profile</h3>
-        <GatsbyImage image={image} alt={author?.name || ""} className="mb-0 mr-2 rounded-full" />
+        <GatsbyImage image={image} alt={author?.name || ""} className="mr-2 mb-0 rounded-full" />
         <strong>{author?.name}</strong>
       </div>
       <div className="py-4">

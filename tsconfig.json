@@ -1,5 +1,12 @@
 {
-  "include": ["./src/**/*", "gatsby-node.ts", "gatsby-config.ts", "gatsby-browser.tsx"],
+  "include": [
+    "./src/**/*",
+    "gatsby-node.ts",
+    "gatsby-config.ts",
+    "gatsby-browser.tsx",
+    "gatsby-ssr.tsx",
+    "scripts/**/*"
+  ],
   "exclude": ["node_modules", "functions/**/*"],
   "compilerOptions": {
     "target": "ESNext",

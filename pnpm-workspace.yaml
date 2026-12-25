@@ -21,3 +21,7 @@ minimumReleaseAgeExclude:
   - pnpm@11.8.0
   # Renovate security update: postcss@8.5.18 || 8.5.23
   - postcss@8.5.18 || 8.5.23
+overrides:
+  # gatsby-plugin-sass@6 は sass-loader@^10 に依存しており、sass@2 で削除された legacy API（render）を呼ぶためビルドが落ちる。
+  # sass@2 に対応した sass-loader（modern API）を使わせる
+  gatsby-plugin-sass>sass-loader: 17.2.0

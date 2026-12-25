@@ -72,7 +72,7 @@
     "eslint-formatter-compact": "9.0.1",
     "eslint-interactive": "14.0.0",
     "eslint-plugin-import": "2.32.0",
-    "eslint-plugin-jsdoc": "65.7.5",
+    "eslint-plugin-jsdoc": "65.8.0",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
     "eslint-plugin-tailwindcss": "4.4.0",

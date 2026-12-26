@@ -10,7 +10,7 @@ swfz の TIL ブログ（https://til.swfz.io）。Gatsbyで静的サイトを作
 | 開発サーバ | `pnpm dev`（Gatsby の develop。http://localhost:8000） |
 | ビルド | `pnpm build`（`END_DATE` / `START_DATE` で対象記事の期間を絞れる。例 `END_DATE=2023-11-01 pnpm build`） |
 | ユニットテスト | `pnpm test`（vitest） |
-| 型チェック | `pnpm typecheck`（tsc） |
+| 型チェック | `pnpm typecheck`（tsc。`functions/` は Workers の型を使うので `functions/tsconfig.json` で別に検査する） |
 | ESLint | `pnpm lint:es` |
 | Prettier のチェック | `pnpm lint:format`（整形は `pnpm format`） |
 | 記事の textlint | `pnpm lint:md`（`content/blog` が対象） |

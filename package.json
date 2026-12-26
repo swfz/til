@@ -139,7 +139,7 @@
     "d1:migrate:local": "wrangler d1 migrations apply til --local",
     "sync-fts:local": "pnpm d1:migrate:local && pnpm build:fts-sql && wrangler d1 execute til --local --file=public/fts.sql",
     "vrt": "playwright test",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p functions",
     "prepare": "husky",
     "postinstall": "patch-package"
   },

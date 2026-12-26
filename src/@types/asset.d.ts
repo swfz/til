@@ -1,9 +1,9 @@
 declare module "*.svg" {
-  const content: any // eslint-disable-line @typescript-eslint/no-explicit-any
+  const content: string
   export default content
 }
 declare module "*.json" {
-  const content: any // eslint-disable-line @typescript-eslint/no-explicit-any
+  const content: unknown
   export default content
 }
 declare module "*.css"

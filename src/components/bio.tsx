@@ -25,7 +25,9 @@ const Bio: React.FC = () => {
     }
   `)
 
-  const { author, social } = data!.site!.siteMetadata!
+  const siteMetadata = data.site?.siteMetadata
+  const author = siteMetadata?.author
+  const social = siteMetadata?.social
   const image = data.avatar?.childImageSharp?.gatsbyImageData || ({} as IGatsbyImageData) // FIXME: not good
 
   return (

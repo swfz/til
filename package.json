@@ -89,7 +89,7 @@
     "lint-staged": "17.7.0",
     "msw": "3.0.10",
     "playwright": "1.63.0",
-    "postcss": "8.5.34",
+    "postcss": "8.5.35",
     "prettier": "3.10.2",
     "tailwindcss": "4.3.5",
     "textlint": "16.1.4",

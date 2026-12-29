@@ -35,7 +35,7 @@ const SEO: React.FC<Props> = ({ description, title, tags, children }) => {
   const titleTemplate = `${title} | ${site.siteMetadata.title}`
 
   const decodedTitle = decodeURI(title || "")
-  const imageUrl = new URL("https://terminal-image.deno.dev/")
+  const imageUrl = new URL("https://terminal-image.swfz.dev/")
   imageUrl.searchParams.append("title", decodedTitle)
   if (tags) {
     imageUrl.searchParams.append("bottom_line_texts", tags.join(","))

@@ -11,7 +11,7 @@ export const onRequestGet: PagesFunction<Env> = async context => {
 }
 
 export const onRequestPost: PagesFunction<Env> = async context => {
-  const params = await context.request.json()
+  const params = await context.request.json<{ slug?: string }>()
   const ip = context.request.headers.get("x-real-ip") || "unknown"
   const slug = params.slug
 
